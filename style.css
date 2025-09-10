@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+    overflow-x: hidden;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+:root{
+    --black:hsl(212,21%,14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+    --Green:hsl(158, 36%, 37%);
+}
+
+body{
+     font-family: "Montserrat", sans-serif;
+     /* font-family: "Fraunces", serif; */
+     background-color: var(--Cream);
+}
+
+
+#product{
+    width: 700px;
+    
+    margin:10rem auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--White);
+    border-radius: 10px;
+    object-fit: cover;
+}
+#product picture img{
+    width: 100%;
+    height: 100%;
+    border-top-left-radius:10px ;
+    border-bottom-left-radius: 10px;
+    
+}
+
+#product .product-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 2rem;
+    padding: 10px 30px;
+    background-color: var(--White);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+#product .product-content p{
+    font-size: 14px;
+    font-family: "Fraunces", serif;
+    line-height: 1.6;
+}
+#product .product-content .perfume{
+    letter-spacing: 5px;
+}
+#product .product-content h2{
+    font-size: 40px;
+    font-family: "Fraunces", serif;
+    line-height: 1;
+}
+#product .product-content .product-price{
+  display: flex;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+#product .product-content .product-price .discount-price{
+    font-size: 30px;
+    color: var(--Green);
+    font-weight: bold;
+    font-family: "Fraunces", serif;
+    
+}
+#product .product-content .cart{
+    font-size: 18px;
+    padding: 15px 20px;
+    background-color: var(--Green);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width:700px){
+    #product{
+        width: 90%;
+       
+        margin:1rem auto;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    #product img{
+        width: 100%;
+        height: 50%;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+    #product .product-content{
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+}
